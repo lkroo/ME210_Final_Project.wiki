@@ -26,3 +26,11 @@ Overall Code Stutruce
 8. Find beacon location -> find targets (2x180 uint)  
      similar to findBotOrientation, findTargets inputs the raw beacon location  
 
+Zach's BeaconLocation Object:
+Class defined functions:
+* .getInfo() returns a 2 x 180 array of boolean values
+* .findBeacons() returns void. Sets ScanFlag = True.
+* .clear() returns void. Sets BeaconLocation.valid = False
+* .checkIfScanning returns 1 if ScanFlag is true
+* beaconUpkeep(uint timeX) is needed in main loop to carry out finding beacons without blocking code. This code will be called WITHIN case 1 in the switch-case statement in the loop.
+
