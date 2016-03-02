@@ -1,6 +1,7 @@
 Welcome to the Team Phoenix's Code Wiki!
 
-Overall Code Stutruce
+Overall Code Structure:
+The main body of the code will be split into a large switch-case statement. We will then use case changes to maneuver through the sequential actions described below. 
 
 1. Find beacon location  
   a) Call beaconlocation. findbeacons()  
@@ -12,7 +13,7 @@ Overall Code Stutruce
               0 means no IR detection  
               1 means IR detection  
 
-1. Find bot orientation  
+2. Find bot orientation  
   a) Call function findBotOrientation (2x180 uint)  
      Computes: current robot heading (A)  
                desired robot heading (B)  
